@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/screenshots/">
+    <File Path="../../../Downloads/console_output.png" />
+    <File Path="../../../Downloads/test_explorer.png" />
+  </Folder>
   <Project Path="Bank/Bank.csproj" Id="7fc63d7d-ef78-4ee2-9739-078db8e25d1c" />
   <Project Path="BankTests/BankTests.csproj" Id="df442646-46a2-42bf-96e6-2482dcb5dabc" />
 </Solution>
